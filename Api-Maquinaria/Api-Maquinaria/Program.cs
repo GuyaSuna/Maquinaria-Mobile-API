@@ -29,6 +29,11 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseMySQL(connectionString!);
 });
 
+builder.Services.AddScoped<IChatRepository, ChatRepository>();
+builder.Services.AddScoped<IChatService, ChatService>();
+builder.Services.AddHttpClient<OpenRouterService>();
+
+
 builder.Services.AddScoped<IEquipmentService, EquipmentsService>();
 builder.Services.AddScoped<IEquipmentRepository, EquipmentsRepository>();
 

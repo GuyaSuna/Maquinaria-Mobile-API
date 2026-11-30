@@ -13,6 +13,7 @@ namespace Api_Maquinaria.Data
         public DbSet<Equipment> Equipments { get; set; }
         public DbSet<Usuario> Usuarios { get; set; }
         public DbSet<PagoRevision> PagosRevision { get; set; }
+        public DbSet<ChatMessage> ChatMessages { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
